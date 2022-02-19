@@ -16,5 +16,5 @@
 # Awards
 | Name | Award         |
 | ------------- | ------------- |
-| Best Data Engineering  | ![Dataeng](https://github.com/Fuenfgeld/DataManagement/blob/3129f3f07e10393e5eee8eaa489bbadf8adb3847/Awards/BestDataEngineering.png) |
+| Best Data Engineering  | ![Dataeng](https://github.com/Fuenfgeld/DataManagement/blob/main/Awards/Small/BestDataEngineering.png) |
 | Content Cell  | Content Cell  |
