@@ -14,7 +14,7 @@
 ### Abschluss Film
 
 # Awards
-| Name | Award         |
-| ------------- | ------------- |
-| Best Data Engineering  | ![Dataeng](https://github.com/Fuenfgeld/DataManagement/blob/main/Awards/Small/BestDataEngineering.png) |
-| Content Cell  | Content Cell  |
+| Name | Award         | Team |
+| ------------- | ------------- | ------------- |
+| Best Data Engineering  | ![Best Data Engineering](https://github.com/Fuenfgeld/DataManagement/blob/main/Awards/Small/BestDataEngineering.png) |
+| Best Documentation | ![Best Documentation](https://github.com/Fuenfgeld/DataManagement/blob/main/Awards/Small/BestDocu.png) |
