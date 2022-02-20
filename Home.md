@@ -1,7 +1,5 @@
 # Kursaufbau
 
-![](https://github.com/Fuenfgeld/DataManagement/issues/1#issue-1145024552)
-
 
 ## Bootcamp
 ### Data Management
