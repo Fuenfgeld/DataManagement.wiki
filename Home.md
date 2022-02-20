@@ -1,19 +1,6 @@
 # Kursaufbau
 
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-
-```mermaid
-graph TD;
-    Data Engineering Bootcamp --> Team A;
-    Data Management Bootcamp--> Team A;
-    Data Engineering Bootcamp --> Team B;
-    Data Management Bootcamp--> Team B;
+![](https://github.com/Fuenfgeld/DataManagement/issues/1#issue-1145024552)ment Bootcamp--> Team B;
 ```
 
 ## Bootcamp
