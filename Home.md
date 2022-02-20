@@ -1,5 +1,13 @@
 # Kursaufbau
 
+```mermaid
+graph TD;
+    Data Engineering Bootcamp --> Team A;
+    Data Management Bootcamp--> Team A;
+    Data Engineering Bootcamp --> Team B;
+    Data Management Bootcamp--> Team B;
+```
+
 ## Bootcamp
 ### Data Management
 ### Data Engineering
