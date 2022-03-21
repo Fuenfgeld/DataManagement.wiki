@@ -1,19 +1,12 @@
 # Kursaufbau
 
-![test](https://github.com/Fuenfgeld/DataManagement/blob/main/Awards/test.md)
+## Github Repositories Boot Camp
+* Data Engineering
+* Data Management
 
-## Bootcamp
-### Data Management
-### Data Engineering
-
-## Daten Projekt
-### Wissenschaftliche Fragestellung
-### Datenmanagementplan
-### Datenschutzfolgenabschätzung
-### Implementierung
-### Auswertung
-### Archivierung
-### Abschluss Film
+## Github Repositories Daten Projekt
+* Team A
+* Team B
 
 # Awards
 ## Bootcamp Awards
