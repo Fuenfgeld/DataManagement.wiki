@@ -9,6 +9,9 @@
 * Python Matplotlib
 * Python SciPy
 * Machine Learning
+
+### Python Übung: https://github.com/Fuenfgeld/DataManagement/blob/main/Exercise/PythonBasicExercise.ipynb
+### Pandas Übung : https://github.com/Fuenfgeld/DataManagement/blob/main/Exercise/PandasExercise.ipynb
 ----------------------
 ## Grundlagen Relationale Datenbanken und SQL
 * https://www.w3schools.com/sql/
@@ -16,3 +19,5 @@
 ### die Folgenden Kapitel:
 SQL Tutorial (bis SQL Any, All) (wichtig)
 SQL Databases ( Folgende Kapitel sind nicht relevant: SQL Injection, SQL Hosting) (wichtig)
+### SQL Übung: https://github.com/Fuenfgeld/DataManagement/blob/main/Exercise/SQLExercise.ipynb
+----------------------------
