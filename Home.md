@@ -12,6 +12,7 @@
 ## Bootcamp Awards
 | Name | Award         | Team |
 | ------------- | ------------- | ------------- |
+| Self Starter | ||
 | Best Explanation | ![Best Explanation](https://github.com/Fuenfgeld/DataManagement/blob/main/Awards/Small/BestExplanation.png) | |
 | Best Exercise | ![Best Exercise](https://github.com/Fuenfgeld/DataManagement/blob/main/Awards/Small/BestExercise.png) | |
 | Peer Award | ![Peer Award](https://github.com/Fuenfgeld/DataManagement/blob/main/Awards/Small/PeerAward.png) | | 
